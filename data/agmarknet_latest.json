@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:00:05.895Z",
+  "generated_at": "2026-12-14T04:00:03.946Z",
   "days": {
     "26-10-2026": [
       {
@@ -3631,6 +3631,75 @@
         "Commodity_Code": 16,
         "Grade": "TD 3 (FAQ)",
         "Max_Price": 15900
+      }
+    ],
+    "13-12-2026": [
+      {
+        "Commodity": "Jute",
+        "Market": "Bethuadahari APMC",
+        "Min_Price": 11200,
+        "State": "West Bengal",
+        "Modal_Price": 11200,
+        "Arrival_Date": "13/12/2026",
+        "District": "Nadia",
+        "Variety": "TD-5",
+        "Commodity_Code": 16,
+        "Grade": "TD 1 (FAQ)",
+        "Max_Price": 13500
+      },
+      {
+        "Commodity": "Jute",
+        "Market": "Karimpur APMC",
+        "Min_Price": 11200,
+        "State": "West Bengal",
+        "Modal_Price": 11200,
+        "Arrival_Date": "13/12/2026",
+        "District": "Nadia",
+        "Variety": "TD-5",
+        "Commodity_Code": 16,
+        "Grade": "TD 1 (FAQ)",
+        "Max_Price": 13500
+      },
+      {
+        "Commodity": "Jute",
+        "Market": "Beldanga APMC",
+        "Min_Price": 14500,
+        "State": "West Bengal",
+        "Modal_Price": 14800,
+        "Arrival_Date": "13/12/2026",
+        "District": "Murshidabad",
+        "Variety": "Other",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 15000
+      },
+      {
+        "Commodity": "Jute",
+        "Market": "Champadanga APMC",
+        "Min_Price": 13400,
+        "State": "West Bengal",
+        "Modal_Price": 13600,
+        "Arrival_Date": "13/12/2026",
+        "District": "Hooghly",
+        "Variety": "TD-5",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 13800
+      }
+    ],
+    "12-12-2026": [
+      {
+        "Commodity": "Jute",
+        "Market": "Beldanga APMC",
+        "Min_Price": 14500,
+        "State": "West Bengal",
+        "Modal_Price": 14800,
+        "Arrival_Date": "12/12/2026",
+        "District": "Murshidabad",
+        "Variety": "Other",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 15000
       }
     ]
   }
