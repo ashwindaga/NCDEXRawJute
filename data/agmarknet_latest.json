@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:00:09.766Z",
+  "generated_at": "2026-12-19T05:00:05.877Z",
   "days": {
     "26-10-2026": [
       {
@@ -4285,6 +4285,19 @@
       },
       {
         "Commodity": "Jute",
+        "Market": "Dinhata APMC",
+        "Min_Price": 15700,
+        "State": "West Bengal",
+        "Modal_Price": 15800,
+        "Arrival_Date": "18/12/2026",
+        "District": "Coochbehar",
+        "Variety": "Other",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 15900
+      },
+      {
+        "Commodity": "Jute",
         "Market": "Haldibari APMC",
         "Min_Price": 15700,
         "State": "West Bengal",
@@ -4308,19 +4321,6 @@
         "Commodity_Code": 16,
         "Grade": "TD 1 (FAQ)",
         "Max_Price": 15200
-      },
-      {
-        "Commodity": "Jute",
-        "Market": "Dinhata APMC",
-        "Min_Price": 15700,
-        "State": "West Bengal",
-        "Modal_Price": 15800,
-        "Arrival_Date": "18/12/2026",
-        "District": "Coochbehar",
-        "Variety": "Other",
-        "Commodity_Code": 16,
-        "Grade": "TD 3 (FAQ)",
-        "Max_Price": 15900
       },
       {
         "Commodity": "Jute",
