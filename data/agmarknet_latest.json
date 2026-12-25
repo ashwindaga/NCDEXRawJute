@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:00:09.845Z",
+  "generated_at": "2026-12-25T04:00:06.866Z",
   "days": {
     "26-10-2026": [
       {
@@ -4618,6 +4618,19 @@
     "22-12-2026": [
       {
         "Commodity": "Jute",
+        "Market": "Beldanga APMC",
+        "Min_Price": 15300,
+        "State": "West Bengal",
+        "Modal_Price": 15500,
+        "Arrival_Date": "22/12/2026",
+        "District": "Murshidabad",
+        "Variety": "Other",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 15800
+      },
+      {
+        "Commodity": "Jute",
         "Market": "Champadanga APMC",
         "Min_Price": 13800,
         "State": "West Bengal",
@@ -4631,16 +4644,16 @@
       },
       {
         "Commodity": "Jute",
-        "Market": "Bethuadahari APMC",
-        "Min_Price": 11200,
+        "Market": "Kasimbazar APMC",
+        "Min_Price": 15000,
         "State": "West Bengal",
-        "Modal_Price": 11200,
+        "Modal_Price": 15200,
         "Arrival_Date": "22/12/2026",
-        "District": "Nadia",
-        "Variety": "TD-5",
+        "District": "Murshidabad",
+        "Variety": "Other",
         "Commodity_Code": 16,
-        "Grade": "TD 1 (FAQ)",
-        "Max_Price": 14000
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 15400
       },
       {
         "Commodity": "Jute",
@@ -4654,6 +4667,19 @@
         "Commodity_Code": 16,
         "Grade": "TD 3 (FAQ)",
         "Max_Price": 15900
+      },
+      {
+        "Commodity": "Jute",
+        "Market": "Bethuadahari APMC",
+        "Min_Price": 11200,
+        "State": "West Bengal",
+        "Modal_Price": 11200,
+        "Arrival_Date": "22/12/2026",
+        "District": "Nadia",
+        "Variety": "TD-5",
+        "Commodity_Code": 16,
+        "Grade": "TD 1 (FAQ)",
+        "Max_Price": 14000
       },
       {
         "Commodity": "Jute",
@@ -4735,6 +4761,32 @@
       }
     ],
     "23-12-2026": [
+      {
+        "Commodity": "Jute",
+        "Market": "Beldanga APMC",
+        "Min_Price": 15300,
+        "State": "West Bengal",
+        "Modal_Price": 15500,
+        "Arrival_Date": "23/12/2026",
+        "District": "Murshidabad",
+        "Variety": "Other",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 15800
+      },
+      {
+        "Commodity": "Jute",
+        "Market": "Kasimbazar APMC",
+        "Min_Price": 15600,
+        "State": "West Bengal",
+        "Modal_Price": 15800,
+        "Arrival_Date": "23/12/2026",
+        "District": "Murshidabad",
+        "Variety": "Other",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 16000
+      },
       {
         "Commodity": "Jute",
         "Market": "Toofanganj APMC",
@@ -4828,6 +4880,19 @@
       },
       {
         "Commodity": "Jute",
+        "Market": "Baxirhat APMC",
+        "Min_Price": 15700,
+        "State": "West Bengal",
+        "Modal_Price": 15800,
+        "Arrival_Date": "23/12/2026",
+        "District": "Coochbehar",
+        "Variety": "Other",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 15900
+      },
+      {
+        "Commodity": "Jute",
         "Market": "Golagokarnath APMC",
         "Min_Price": 3900,
         "State": "Uttar Pradesh",
@@ -4854,16 +4919,83 @@
       },
       {
         "Commodity": "Jute",
-        "Market": "Baxirhat APMC",
-        "Min_Price": 15700,
+        "Market": "Champadanga APMC",
+        "Min_Price": 13800,
         "State": "West Bengal",
-        "Modal_Price": 15800,
+        "Modal_Price": 13800,
         "Arrival_Date": "23/12/2026",
-        "District": "Coochbehar",
+        "District": "Hooghly",
+        "Variety": "TD-5",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 14000
+      }
+    ],
+    "24-12-2026": [
+      {
+        "Commodity": "Jute",
+        "Market": "Kasimbazar APMC",
+        "Min_Price": 15800,
+        "State": "West Bengal",
+        "Modal_Price": 16000,
+        "Arrival_Date": "24/12/2026",
+        "District": "Murshidabad",
         "Variety": "Other",
         "Commodity_Code": 16,
         "Grade": "TD 3 (FAQ)",
-        "Max_Price": 15900
+        "Max_Price": 16200
+      },
+      {
+        "Commodity": "Jute",
+        "Market": "Karimpur APMC",
+        "Min_Price": 11200,
+        "State": "West Bengal",
+        "Modal_Price": 11200,
+        "Arrival_Date": "24/12/2026",
+        "District": "Nadia",
+        "Variety": "TD-5",
+        "Commodity_Code": 16,
+        "Grade": "TD 1 (FAQ)",
+        "Max_Price": 14500
+      },
+      {
+        "Commodity": "Jute",
+        "Market": "Bethuadahari APMC",
+        "Min_Price": 11200,
+        "State": "West Bengal",
+        "Modal_Price": 11200,
+        "Arrival_Date": "24/12/2026",
+        "District": "Nadia",
+        "Variety": "TD-5",
+        "Commodity_Code": 16,
+        "Grade": "TD 1 (FAQ)",
+        "Max_Price": 14500
+      },
+      {
+        "Commodity": "Jute",
+        "Market": "Nadia APMC",
+        "Min_Price": 11200,
+        "State": "West Bengal",
+        "Modal_Price": 11300,
+        "Arrival_Date": "24/12/2026",
+        "District": "Nadia",
+        "Variety": "TD-5",
+        "Commodity_Code": 16,
+        "Grade": "TD 1 (FAQ)",
+        "Max_Price": 15200
+      },
+      {
+        "Commodity": "Jute",
+        "Market": "Champadanga APMC",
+        "Min_Price": 13800,
+        "State": "West Bengal",
+        "Modal_Price": 13800,
+        "Arrival_Date": "24/12/2026",
+        "District": "Hooghly",
+        "Variety": "TD-5",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 14000
       }
     ]
   }
