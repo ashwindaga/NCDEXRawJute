@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:00:06.102Z",
+  "generated_at": "2026-12-28T04:00:05.917Z",
   "days": {
     "26-10-2026": [
       {
@@ -5011,6 +5011,19 @@
         "Commodity_Code": 16,
         "Grade": "TD 1 (FAQ)",
         "Max_Price": 15000
+      },
+      {
+        "Commodity": "Jute",
+        "Market": "Champadanga APMC",
+        "Min_Price": 13800,
+        "State": "West Bengal",
+        "Modal_Price": 13800,
+        "Arrival_Date": "26/12/2026",
+        "District": "Hooghly",
+        "Variety": "TD-5",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 14000
       },
       {
         "Commodity": "Jute",
