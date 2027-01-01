@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:00:12.544Z",
+  "generated_at": "2027-01-01T05:00:03.952Z",
   "days": {
     "26-10-2026": [
       {
@@ -5531,6 +5531,19 @@
     "30-12-2026": [
       {
         "Commodity": "Jute",
+        "Market": "Mekhliganj APMC",
+        "Min_Price": 16000,
+        "State": "West Bengal",
+        "Modal_Price": 16100,
+        "Arrival_Date": "30/12/2026",
+        "District": "Coochbehar",
+        "Variety": "Other",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 16200
+      },
+      {
+        "Commodity": "Jute",
         "Market": "Kasimbazar APMC",
         "Min_Price": 15800,
         "State": "West Bengal",
@@ -5544,7 +5557,7 @@
       },
       {
         "Commodity": "Jute",
-        "Market": "Mekhliganj APMC",
+        "Market": "Mathabhanga APMC",
         "Min_Price": 16000,
         "State": "West Bengal",
         "Modal_Price": 16100,
@@ -5596,45 +5609,6 @@
       },
       {
         "Commodity": "Jute",
-        "Market": "Mathabhanga APMC",
-        "Min_Price": 16000,
-        "State": "West Bengal",
-        "Modal_Price": 16100,
-        "Arrival_Date": "30/12/2026",
-        "District": "Coochbehar",
-        "Variety": "Other",
-        "Commodity_Code": 16,
-        "Grade": "TD 3 (FAQ)",
-        "Max_Price": 16200
-      },
-      {
-        "Commodity": "Jute",
-        "Market": "Champadanga APMC",
-        "Min_Price": 14000,
-        "State": "West Bengal",
-        "Modal_Price": 14300,
-        "Arrival_Date": "30/12/2026",
-        "District": "Hooghly",
-        "Variety": "TD-5",
-        "Commodity_Code": 16,
-        "Grade": "TD 3 (FAQ)",
-        "Max_Price": 14500
-      },
-      {
-        "Commodity": "Jute",
-        "Market": "Karimpur APMC",
-        "Min_Price": 11200,
-        "State": "West Bengal",
-        "Modal_Price": 11200,
-        "Arrival_Date": "30/12/2026",
-        "District": "Nadia",
-        "Variety": "TD-5",
-        "Commodity_Code": 16,
-        "Grade": "TD 1 (FAQ)",
-        "Max_Price": 14800
-      },
-      {
-        "Commodity": "Jute",
         "Market": "Haldibari APMC",
         "Min_Price": 16000,
         "State": "West Bengal",
@@ -5671,6 +5645,32 @@
         "Commodity_Code": 16,
         "Grade": "TD 3 (FAQ)",
         "Max_Price": 16200
+      },
+      {
+        "Commodity": "Jute",
+        "Market": "Champadanga APMC",
+        "Min_Price": 14000,
+        "State": "West Bengal",
+        "Modal_Price": 14300,
+        "Arrival_Date": "30/12/2026",
+        "District": "Hooghly",
+        "Variety": "TD-5",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 14500
+      },
+      {
+        "Commodity": "Jute",
+        "Market": "Karimpur APMC",
+        "Min_Price": 11200,
+        "State": "West Bengal",
+        "Modal_Price": 11200,
+        "Arrival_Date": "30/12/2026",
+        "District": "Nadia",
+        "Variety": "TD-5",
+        "Commodity_Code": 16,
+        "Grade": "TD 1 (FAQ)",
+        "Max_Price": 14800
       }
     ],
     "31-12-2026": [
@@ -5703,19 +5703,6 @@
       {
         "Commodity": "Jute",
         "Market": "Haldibari APMC",
-        "Min_Price": 16000,
-        "State": "West Bengal",
-        "Modal_Price": 16100,
-        "Arrival_Date": "31/12/2026",
-        "District": "Coochbehar",
-        "Variety": "Other",
-        "Commodity_Code": 16,
-        "Grade": "TD 3 (FAQ)",
-        "Max_Price": 16200
-      },
-      {
-        "Commodity": "Jute",
-        "Market": "Baxirhat APMC",
         "Min_Price": 16000,
         "State": "West Bengal",
         "Modal_Price": 16100,
@@ -5803,6 +5790,19 @@
         "Commodity_Code": 16,
         "Grade": "TD 1 (FAQ)",
         "Max_Price": 15000
+      },
+      {
+        "Commodity": "Jute",
+        "Market": "Baxirhat APMC",
+        "Min_Price": 16000,
+        "State": "West Bengal",
+        "Modal_Price": 16100,
+        "Arrival_Date": "31/12/2026",
+        "District": "Coochbehar",
+        "Variety": "Other",
+        "Commodity_Code": 16,
+        "Grade": "TD 3 (FAQ)",
+        "Max_Price": 16200
       }
     ]
   }
